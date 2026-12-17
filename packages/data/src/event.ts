@@ -43,4 +43,12 @@ export const ABYSSAL_AMBUSH_EVENTS: AbyssalAmbushEvent[] = [
         monster: 'Skylla',
         story: 'Legendan mukaan tämä hirvittävä hirviö syntyi, kun velho Kirke myrkytti lähteen, jossa Skylla, aikanaan nymphin tytär, tapasi käydä pesulla. Hän mutatoitui nykyiseen muotoonsa ja on pelon avulla johtanut merenkulkijoita hulluuden rajoille siitä asti, sillä hän syö kaikki jotka tulevat liian lähelle.',
     },
+    {
+        name: 'Uuden vuoden väijytys',
+        startTime: new Date('2026-12-12T09:00:00Z'),
+        endTime: new Date('2027-01-04T09:00:00Z'),
+        // TODO
+        // monster: '',
+        // story: '',
+    },
 ];
