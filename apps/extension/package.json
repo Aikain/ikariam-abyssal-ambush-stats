@@ -25,16 +25,16 @@
         "@ikariam-abyssal-ambush-stats/eslint-config": "*",
         "@ikariam-abyssal-ambush-stats/types": "*",
         "@ikariam-abyssal-ambush-stats/typescript-config": "*",
-        "@rolldown/plugin-babel": "^0.2.4",
-        "@types/chrome": "^0.3.6",
-        "@types/react": "^19.3.0",
+        "@rolldown/plugin-babel": "^0.3.2",
+        "@types/chrome": "^0.3.10",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.1.2",
+        "@vitejs/plugin-react": "^6.3.1",
         "babel-plugin-react-compiler": "^1.0.0",
         "eslint": "^9.39.5",
         "typescript": "^6.0.3",
-        "vite": "^8.4.4",
+        "vite": "^8.4.2",
         "vite-plugin-svgr": "^5.2.0",
-        "vitest": "^5.0.5"
+        "vitest": "^5.1.2"
     }
 }
